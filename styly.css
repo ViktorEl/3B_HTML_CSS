@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500&display=swap');
 
+
 body {
     background-color: rgb(207, 218, 228);
     /*background: linear-gradient(to right, rgb(225, 183, 183),rgb(44, 206, 93));
@@ -16,10 +17,13 @@ body {
     font-size: 60px;
     font-family:'Roboto', sans-serif;
     text-shadow: 5px 5px 5px #ffff00;
+    border: 1px solid black;
+    margin-top: 0px;
 }
 
 p {
     font-style: italic;
+    margin-top: 20px;
 }
 
 img {
@@ -44,6 +48,7 @@ img {
     border-radius: 10px;
     padding: 5px;
     transition: 0.5s ease;
+    margin-left: 5px;
 }
 
 .tlacidlo:hover {
